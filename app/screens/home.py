@@ -39,5 +39,5 @@ class HomeScreen(Screen):
         elif not self.mqtt["connected"]: # Displkay NO MQTT if failed to connect to mqtt
             self._center_text("NO MQTT", 56, 0)
         else:
-            self._center_text("ACESO", 56, 0)
+            self._center_text("AKESO", 56, 0)
         self.oled.show()

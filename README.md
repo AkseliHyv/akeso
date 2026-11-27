@@ -1,8 +1,8 @@
-# <img src="docs/assets/aceso.png" alt="Aceso" width="360">
+# <img src="docs/assets/akeso.png" alt="Akeso" width="360">
 
 MicroPython firmware for a heart rate variability (HRV) measurement device that uses photoplethysmography (PPG). The device reads the PPG signal through a pulse sensor and shows the results on an OLED display, with a rotary encoder and buttons for navigation.
 
-![A measurement and Kubios analysis on the Aceso display](docs/assets/aceso.gif)
+![A measurement and Kubios analysis on the Akeso display](docs/assets/akeso.gif)
 
 ## Features
 
